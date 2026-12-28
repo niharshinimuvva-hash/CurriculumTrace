@@ -1,0 +1,40 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Local model files
+models/
+ollama_models/
+
+# Keep project data and evaluation outputs unless explicitly excluded.
+inspect_pdf.py
+inspect_questions.py
+inspect_sections.py
+test_embedding.py
+results/baseline_results.csv
+results/evaluation_results.csv
+results/evaluation_results_before_checker_fix.csv
+results/hybrid_baseline_results.csv
+results/top_k_10_results.csv

@@ -1,0 +1,9 @@
+Baseline Evaluation
+Total questions: 25
+Correct answers: 25
+Accuracy: 100.00%
+Average response time: 4.78 seconds
+Unanswerable questions: 5
+Hallucinations: 0
+Hallucination rate: 0.00%
+Maximum sampled Python memory: 40.69 MB

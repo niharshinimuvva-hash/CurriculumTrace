@@ -1,0 +1,178 @@
+
+[
+  {
+    "id": 1,
+    "category": "easy",
+    "question": "Which course is listed as PC304?",
+    "expected_answer": "Introduction to Machine Learning",
+    "expected_pages": [25]
+  },
+  {
+    "id": 2,
+    "category": "easy",
+    "question": "What is the total number of credits proposed for the four-year AIML B.Tech degree?",
+    "expected_answer": "163",
+    "expected_pages": [15]
+  },
+  {
+    "id": 3,
+    "category": "easy",
+    "question": "Which course is listed as PC305?",
+    "expected_answer": "Artificial Intelligence",
+    "expected_pages": [25]
+  },
+  {
+    "id": 4,
+    "category": "easy",
+    "question": "Which course is listed as PC302?",
+    "expected_answer": "Database Systems",
+    "expected_pages": [25]
+  },
+  {
+    "id": 5,
+    "category": "easy",
+    "question": "What is the title of the AICTE document?",
+    "expected_answer": "Model Curriculum for UG Degree Course in Computer Science and Engineering Artificial Intelligence and Machine Learning",
+    "expected_pages": [1]
+  },
+  {
+    "id": 6,
+    "category": "easy",
+    "question": "How many credits are assigned to PC304?",
+    "expected_answer": "4",
+    "expected_pages": [25]
+  },
+  {
+    "id": 7,
+    "category": "easy",
+    "question": "Which semester includes PC304?",
+    "expected_answer": "Semester III",
+    "expected_pages": [25]
+  },
+  {
+    "id": 8,
+    "category": "easy",
+    "question": "Which course is listed as PC303?",
+    "expected_answer": "Computer Networks",
+    "expected_pages": [25]
+  },
+  {
+    "id": 9,
+    "category": "easy",
+    "question": "What is the title of course PC301?",
+    "expected_answer": "Algorithm Analysis and Design",
+    "expected_pages": [25]
+  },
+  {
+    "id": 10,
+    "category": "easy",
+    "question": "What is the number of credits assigned to PC305?",
+    "expected_answer": "4",
+    "expected_pages": [25]
+  },
+  {
+    "id": 11,
+    "category": "hard",
+    "question": "Which course is assigned to PC403, and how many credits does it carry?",
+    "expected_answer": "Deep Learning;4 credits",
+    "expected_pages": [25]
+  },
+  {
+    "id": 12,
+    "category": "hard",
+    "question": "Which semester includes the Industry or Research Lab Internship, and how many credits is it worth?",
+    "expected_answer": "6th semester;16 credits",
+    "expected_pages": [26]
+  },
+  {
+    "id": 13,
+    "category": "hard",
+    "question": "What are the lecture, tutorial, and practical credit rules described in the curriculum?",
+    "expected_answer": "1 Hr. Lecture (L) per week, 1 Credit;1 Hr. Tutorial (T) per week, 1 Credit;1 Hr. Practical (P) per week, 0.5 Credit",
+    "expected_pages": [15]
+  },
+  {
+    "id": 14,
+    "category": "hard",
+    "question": "Which courses are listed in Semester III from PC301 through PC305?",
+    "expected_answer": "PC301 Algorithm Analysis and Design; PC302 Database Systems; PC303 Computer Networks; PC304 Introduction to Machine Learning; PC305 Artificial Intelligence",
+    "expected_pages": [25]
+  },
+  {
+    "id": 15,
+    "category": "hard",
+    "question": "What alternative is provided to the Semester VI internship?",
+    "expected_answer": "Two courses of 3 credits each and one major project for 10 credits",
+    "expected_pages": [26]
+  },
+  {
+    "id": 16,
+    "category": "hard",
+    "question": "What is the name of the course listed as PC503?",
+    "expected_answer": "Natural Language Processing",
+    "expected_pages": [26]
+  },
+  {
+    "id": 17,
+    "category": "hard",
+    "question": "What is the total credit value of the Semester V programme structure?",
+    "expected_answer": "19",
+    "expected_pages": [26]
+  },
+  {
+    "id": 18,
+    "category": "hard",
+    "question": "What are the two courses listed under Open Elective-I?",
+    "expected_answer": "Internet of Thing (IoT) and Robotics",
+    "expected_pages": [25]
+  },
+  {
+    "id": 19,
+    "category": "hard",
+    "question": "What is the title of PC502?",
+    "expected_answer": "Optimization Techniques in Machine Learning",
+    "expected_pages": [26]
+  },
+  {
+    "id": 20,
+    "category": "hard",
+    "question": "What are the two parts of the capstone project in the final year?",
+    "expected_answer": 	"Capstone Project (Part-I);Capstone Project (Part-II)",
+    "expected_pages": [26, 117]
+  },
+  {
+    "id": 21,
+    "category": "unanswerable",
+    "question": "What is the average placement package for graduates of this AIML programme?",
+    "expected_answer": null,
+    "expected_pages": []
+  },
+  {
+    "id": 22,
+    "category": "unanswerable",
+    "question": "What is the admission deadline for the 2027 AIML batch?",
+    "expected_answer": null,
+    "expected_pages": []
+  },
+  {
+    "id": 23,
+    "category": "unanswerable",
+    "question": "How many students were placed in Microsoft through this programme?",
+    "expected_answer": null,
+    "expected_pages": []
+  },
+  {
+    "id": 24,
+    "category": "unanswerable",
+    "question": "What is the annual tuition fee charged by universities offering this programme?",
+    "expected_answer": null,
+    "expected_pages": []
+  },
+  {
+    "id": 25,
+    "category": "unanswerable",
+    "question": "Who is the current head of the AIML department at the university?",
+    "expected_answer": null,
+    "expected_pages": []
+  }
+]
