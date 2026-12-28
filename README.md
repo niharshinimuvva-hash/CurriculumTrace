@@ -201,7 +201,7 @@ Final selected configuration: `TOP_K = 5`.
 - Accuracy represents the result of the automated checker on this particular test set, not universal answer accuracy.
 - Hallucination rate was measured on five unanswerable questions.
 - Memory represents sampled Python-process RSS, not total system or Ollama memory.
-- Citation-page matching does not independently verify the semantic support of every citation.
+- Answer correctness and citation-page matching are evaluated separately. An answer may contain the expected information while its cited page does not match the expected page set. The automated correctness checker primarily evaluates answer content for answerable questions and abstention behavior for unanswerable questions. Citation-page matching does not independently establish semantic citation validity.
 
 ### Evaluation files
 
@@ -268,6 +268,12 @@ CurriculumTrace/
 |   |-- evaluation_results_baseline.csv
 |   |-- top_k_3_results.csv
 |   |-- baseline_summary.txt
+|
+|-- docs/
+|   |-- one_page_execution_note.md
+|
+|-- deliverables/
+|   |-- CurriculumTrace_Part_C_University_Scoring.xlsx
 |
 |-- .gitignore
 |-- requirements.txt
