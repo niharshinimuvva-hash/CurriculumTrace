@@ -285,3 +285,8 @@ The initial model downloads require internet access. Once the models are install
 The source curriculum document belongs to its respective publisher. Refer to the original AICTE publication and its applicable distribution terms.
 
 The project code is provided for educational and demonstration purposes.
+
+## Additional Deliverables
+
+- [One-page execution note](docs/one_page_execution_note.md)
+- [University scoring workbook](deliverables/CurriculumTrace_Part_C_University_Scoring.xlsx)
